@@ -1,5 +1,5 @@
 PRIVACY POLICY
-This privacy policy governs your use of the software application Ichiro Motoring (“Application”) for mobile devices that was created by Developer Praneeth Sohan Perera. The Application is  having information about Japanese Spare Parts 
+This privacy policy governs your use of the software application InstantEbooks (“Application”) for mobile devices that was created by Developer  Perera WDPS. The Application is  having information about ebooks 
 
  
 What information does the Application obtain and how is it used?
@@ -36,7 +36,7 @@ when we believe in good faith that disclosure is necessary to protect our rights
 
 with our trusted services providers who work on our behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
 
-if Developer Praneeth Sohan Perera is involved in a merger, acquisition, or sale of all or a portion of its assets, you will be notified via email and/or a prominent notice on our Web site of any change in ownership or uses of this information, as well as any choices you may have regarding this information.
+if Developer  Perera WDPS is involved in a merger, acquisition, or sale of all or a portion of its assets, you will be notified via email and/or a prominent notice on our Web site of any change in ownership or uses of this information, as well as any choices you may have regarding this information.
 
 to advertisers and third party advertising networks and analytics companies as described in the section below
  
